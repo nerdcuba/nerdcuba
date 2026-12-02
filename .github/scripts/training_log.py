@@ -112,6 +112,7 @@ def render(total, days, langs):
 <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="{VIO}"/><stop offset="1" stop-color="{CYA}"/></linearGradient>
 <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{VIO}" stop-opacity=".35"/><stop offset="1" stop-color="{VIO}" stop-opacity="0"/></linearGradient>
 <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{VIO}" stop-opacity=".7"/><stop offset="1" stop-color="{CYA}" stop-opacity=".3"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <clipPath id="mix"><rect x="840" y="300" width="300" height="10" rx="5"/></clipPath>
 </defs>
 <style>
@@ -126,8 +127,9 @@ text{{font-family:{FONT}}}
 </style>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{BG}" stroke="url(#bd)" stroke-width="1.5"/>''')
     upd = dt.date.today().isoformat()
+    dots = "".join(f'<tspan fill="#34d399" opacity=".15">.<animate attributeName="opacity" values=".15;1;.15" dur="1.5s" begin="{i*0.25}s" repeatCount="indefinite"/></tspan>' for i in range(3))
     s.append(f'''<circle cx="34" cy="38" r="4.5" fill="#34d399" class="pl"/>
-<text x="48" y="43" font-size="14" fill="{TXT}">run: <tspan fill="{YEL}">{escape(USER)}/activity</tspan> <tspan fill="{MUTED}">· status:</tspan> <tspan fill="#34d399">training</tspan></text>
+<text x="48" y="43" font-size="14" fill="{TXT}">run: <tspan fill="{YEL}">{escape(USER)}/activity</tspan> <tspan fill="{MUTED}">· status:</tspan> <tspan fill="#34d399">training</tspan>{dots}</text>
 <text x="{W-32}" y="43" font-size="12" fill="{MUTED}" text-anchor="end">updated {upd} · window: 52w</text>
 <path d="M1,62 H{W-1}" stroke="#fff" stroke-opacity=".06"/>''')
     # chart
@@ -145,7 +147,10 @@ text{{font-family:{FONT}}}
             s.append(f'<text x="{x:.1f}" y="{cy1+20}" font-size="11" fill="#475569" text-anchor="middle">{m}</text>')
     if line:
         s.append(f'<path d="{area}" fill="url(#a)" class="ar"/>')
-        s.append(f'<path d="{line}" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" pathLength="1" class="ln"/>')
+        s.append(f'<path d="{line}" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" pathLength="1" class="ln" id="curve"/>')
+        s.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="7s" begin="2.4s" repeatCount="indefinite"/>'
+                 f'<circle r="9" fill="{CYA}" opacity=".25"/><circle r="3.2" fill="#fff"/>'
+                 f'<animateMotion dur="7s" begin="2.4s" repeatCount="indefinite"><mpath href="#curve"/></animateMotion></g>')
         lx, ly = pts[-1]
         s.append(f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="9" fill="{CYA}" class="pl" opacity=".3"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="{CYA}"/>')
     # tiles
@@ -172,6 +177,7 @@ text{{font-family:{FONT}}}
         w = 300 * v / tot
         s.append(f'<rect x="{x:.1f}" y="300" width="{w+.5:.1f}" height="10" fill="{MIX_COLORS[i % len(MIX_COLORS)]}"/>')
         x += w
+    s.append('<rect x="760" y="300" width="70" height="10" fill="url(#sh)"><animate attributeName="x" values="760;1160;1160" keyTimes="0;.4;1" dur="5s" begin="1.5s" repeatCount="indefinite"/></rect>')
     s.append('</g>')
     for i, (name, v) in enumerate(parts[:6]):
         lx, ly = 840 + (i % 2) * 156, 330 + (i // 2) * 20
