@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".3"/></linearGradient>
+<clipPath id="mix"><rect x="840" y="300" width="300" height="10" rx="5"/></clipPath>
+</defs>
+<style>
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.9}}
+.ln{animation:draw 2.2s ease-out}
+.ar{animation:fade 2.4s ease-in}
+.tile{animation:fade .8s ease-out}
+.pl{animation:pulse 1.6s ease-in-out infinite}
+text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+</style>
+<rect x="1" y="1" width="1198" height="398" rx="16" fill="#0a0b14" stroke="url(#bd)" stroke-width="1.5"/>
+<circle cx="34" cy="38" r="4.5" fill="#34d399" class="pl"/>
+<text x="48" y="43" font-size="14" fill="#e2e8f0">run: <tspan fill="#e6db74">nerdcuba/activity</tspan> <tspan fill="#64748b">· status:</tspan> <tspan fill="#34d399">training</tspan></text>
+<text x="1168" y="43" font-size="12" fill="#64748b" text-anchor="end">updated 2026-12-02 · window: 52w</text>
+<path d="M1,62 H1199" stroke="#fff" stroke-opacity=".06"/>
+<text x="64" y="86" font-size="12" fill="#64748b">train/contributions_per_week</text>
+<path d="M64,330.0 H790" stroke="#fff" stroke-opacity="0.1"/>
+<text x="54" y="334.0" font-size="11" fill="#475569" text-anchor="end">0</text>
+<path d="M64,271.5 H790" stroke="#fff" stroke-opacity="0.045"/>
+<text x="54" y="275.5" font-size="11" fill="#475569" text-anchor="end">42</text>
+<path d="M64,213.0 H790" stroke="#fff" stroke-opacity="0.045"/>
+<text x="54" y="217.0" font-size="11" fill="#475569" text-anchor="end">83</text>
+<path d="M64,154.5 H790" stroke="#fff" stroke-opacity="0.045"/>
+<text x="54" y="158.5" font-size="11" fill="#475569" text-anchor="end">124</text>
+<path d="M64,96.0 H790" stroke="#fff" stroke-opacity="0.045"/>
+<text x="54" y="100.0" font-size="11" fill="#475569" text-anchor="end">166</text>
+<text x="120.9" y="350" font-size="11" fill="#475569" text-anchor="middle">jan</text>
+<text x="234.8" y="350" font-size="11" fill="#475569" text-anchor="middle">feb</text>
+<text x="291.8" y="350" font-size="11" fill="#475569" text-anchor="middle">mar</text>
+<text x="348.7" y="350" font-size="11" fill="#475569" text-anchor="middle">apr</text>
+<text x="405.6" y="350" font-size="11" fill="#475569" text-anchor="middle">may</text>
+<text x="462.6" y="350" font-size="11" fill="#475569" text-anchor="middle">jun</text>
+<text x="519.5" y="350" font-size="11" fill="#475569" text-anchor="middle">jul</text>
+<text x="576.5" y="350" font-size="11" fill="#475569" text-anchor="middle">aug</text>
+<text x="633.4" y="350" font-size="11" fill="#475569" text-anchor="middle">sep</text>
+<text x="690.4" y="350" font-size="11" fill="#475569" text-anchor="middle">oct</text>
+<text x="747.3" y="350" font-size="11" fill="#475569" text-anchor="middle">nov</text>
+<path d="M64.0,330.0 C66.4,329.8 73.5,329.1 78.2,328.6 C83.0,328.1 87.7,326.9 92.5,327.2 C97.2,327.4 102.0,329.5 106.7,330.0 C111.5,330.0 116.2,330.0 120.9,330.0 C125.7,330.0 130.4,330.0 135.2,330.0 C139.9,330.0 144.7,330.0 149.4,330.0 C154.2,330.0 158.9,330.0 163.6,330.0 C168.4,330.0 173.1,330.0 177.9,330.0 C182.6,330.0 187.4,330.0 192.1,330.0 C196.9,330.0 201.6,330.0 206.4,330.0 C211.1,330.0 215.8,330.0 220.6,330.0 C225.3,330.0 230.1,330.0 234.8,330.0 C239.6,329.8 244.3,328.6 249.1,328.6 C253.8,328.6 258.5,329.8 263.3,330.0 C268.0,330.0 272.8,330.0 277.5,330.0 C282.3,330.0 287.0,330.0 291.8,330.0 C296.5,330.0 301.3,330.0 306.0,330.0 C310.7,315.4 315.5,250.8 320.2,242.6 C325.0,234.4 329.7,286.8 334.5,280.7 C339.2,274.6 344.0,203.8 348.7,206.0 C353.5,208.1 358.2,272.9 362.9,293.3 C367.7,313.8 372.4,322.5 377.2,328.6 C381.9,330.0 386.7,330.0 391.4,330.0 C396.2,330.0 400.9,330.0 405.6,328.6 C410.4,323.7 415.1,312.1 419.9,300.4 C424.6,288.7 429.4,256.9 434.1,258.1 C438.9,259.3 443.6,296.2 448.4,307.4 C453.1,318.7 457.8,322.0 462.6,325.8 C467.3,329.5 472.1,329.3 476.8,330.0 C481.6,330.0 486.3,330.0 491.1,330.0 C495.8,329.1 500.5,325.3 505.3,324.4 C510.0,323.4 514.8,323.9 519.5,324.4 C524.3,324.8 529.0,326.5 533.8,327.2 C538.5,327.9 543.3,328.1 548.0,328.6 C552.7,329.1 557.5,330.0 562.2,330.0 C567.0,328.6 571.7,320.1 576.5,320.1 C581.2,320.1 586.0,330.0 590.7,330.0 C595.5,327.9 600.2,307.4 604.9,307.4 C609.7,307.4 614.4,329.3 619.2,330.0 C623.9,330.0 628.7,313.8 633.4,311.7 C638.2,309.6 642.9,314.3 647.6,317.3 C652.4,320.4 657.1,328.4 661.9,330.0 C666.6,330.0 671.4,328.6 676.1,327.2 C680.9,325.8 685.6,321.5 690.4,321.5 C695.1,321.5 699.8,328.8 704.6,327.2 C709.3,325.5 714.1,314.5 718.8,311.7 C723.6,308.9 728.3,316.8 733.1,310.3 C737.8,303.7 742.5,282.1 747.3,272.2 C752.0,262.3 756.8,275.3 761.5,251.1 C766.3,226.9 771.0,128.9 775.8,127.0 C780.5,125.1 787.6,221.0 790.0,239.8 L790,330 L64,330 Z" fill="url(#a)" class="ar"/>
+<path d="M64.0,330.0 C66.4,329.8 73.5,329.1 78.2,328.6 C83.0,328.1 87.7,326.9 92.5,327.2 C97.2,327.4 102.0,329.5 106.7,330.0 C111.5,330.0 116.2,330.0 120.9,330.0 C125.7,330.0 130.4,330.0 135.2,330.0 C139.9,330.0 144.7,330.0 149.4,330.0 C154.2,330.0 158.9,330.0 163.6,330.0 C168.4,330.0 173.1,330.0 177.9,330.0 C182.6,330.0 187.4,330.0 192.1,330.0 C196.9,330.0 201.6,330.0 206.4,330.0 C211.1,330.0 215.8,330.0 220.6,330.0 C225.3,330.0 230.1,330.0 234.8,330.0 C239.6,329.8 244.3,328.6 249.1,328.6 C253.8,328.6 258.5,329.8 263.3,330.0 C268.0,330.0 272.8,330.0 277.5,330.0 C282.3,330.0 287.0,330.0 291.8,330.0 C296.5,330.0 301.3,330.0 306.0,330.0 C310.7,315.4 315.5,250.8 320.2,242.6 C325.0,234.4 329.7,286.8 334.5,280.7 C339.2,274.6 344.0,203.8 348.7,206.0 C353.5,208.1 358.2,272.9 362.9,293.3 C367.7,313.8 372.4,322.5 377.2,328.6 C381.9,330.0 386.7,330.0 391.4,330.0 C396.2,330.0 400.9,330.0 405.6,328.6 C410.4,323.7 415.1,312.1 419.9,300.4 C424.6,288.7 429.4,256.9 434.1,258.1 C438.9,259.3 443.6,296.2 448.4,307.4 C453.1,318.7 457.8,322.0 462.6,325.8 C467.3,329.5 472.1,329.3 476.8,330.0 C481.6,330.0 486.3,330.0 491.1,330.0 C495.8,329.1 500.5,325.3 505.3,324.4 C510.0,323.4 514.8,323.9 519.5,324.4 C524.3,324.8 529.0,326.5 533.8,327.2 C538.5,327.9 543.3,328.1 548.0,328.6 C552.7,329.1 557.5,330.0 562.2,330.0 C567.0,328.6 571.7,320.1 576.5,320.1 C581.2,320.1 586.0,330.0 590.7,330.0 C595.5,327.9 600.2,307.4 604.9,307.4 C609.7,307.4 614.4,329.3 619.2,330.0 C623.9,330.0 628.7,313.8 633.4,311.7 C638.2,309.6 642.9,314.3 647.6,317.3 C652.4,320.4 657.1,328.4 661.9,330.0 C666.6,330.0 671.4,328.6 676.1,327.2 C680.9,325.8 685.6,321.5 690.4,321.5 C695.1,321.5 699.8,328.8 704.6,327.2 C709.3,325.5 714.1,314.5 718.8,311.7 C723.6,308.9 728.3,316.8 733.1,310.3 C737.8,303.7 742.5,282.1 747.3,272.2 C752.0,262.3 756.8,275.3 761.5,251.1 C766.3,226.9 771.0,128.9 775.8,127.0 C780.5,125.1 787.6,221.0 790.0,239.8" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" pathLength="1" class="ln"/>
+<circle cx="790.0" cy="239.8" r="9" fill="#22d3ee" class="pl" opacity=".3"/><circle cx="790.0" cy="239.8" r="4" fill="#22d3ee"/>
+<g class="tile"><rect x="840" y="84" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
+<text x="854" y="106" font-size="11" fill="#64748b">total_steps</text>
+<text x="854" y="136" font-size="26" font-weight="700" fill="url(#g)">706</text>
+<text x="854" y="154" font-size="10" fill="#475569">contributions · 1y</text></g>
+<g class="tile"><rect x="996" y="84" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
+<text x="1010" y="106" font-size="11" fill="#64748b">active_days</text>
+<text x="1010" y="136" font-size="26" font-weight="700" fill="url(#g)">67</text>
+<text x="1010" y="154" font-size="10" fill="#475569">18% of the year</text></g>
+<g class="tile"><rect x="840" y="176" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
+<text x="854" y="198" font-size="11" fill="#64748b">current_streak</text>
+<text x="854" y="228" font-size="26" font-weight="700" fill="url(#g)">2d</text>
+<text x="854" y="246" font-size="10" fill="#475569">consecutive days</text></g>
+<g class="tile"><rect x="996" y="176" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
+<text x="1010" y="198" font-size="11" fill="#64748b">best_week</text>
+<text x="1010" y="228" font-size="26" font-weight="700" fill="url(#g)">144</text>
+<text x="1010" y="246" font-size="10" fill="#475569">peak throughput</text></g>
+<text x="840" y="290" font-size="11" fill="#64748b">dataset_mix</text>
+<g clip-path="url(#mix)"><rect x="840" y="300" width="300" height="10" fill="#1e2233"/>
+<rect x="840.0" y="300" width="234.6" height="10" fill="#8b5cf6"/>
+<rect x="1074.1" y="300" width="30.5" height="10" fill="#22d3ee"/>
+<rect x="1104.1" y="300" width="18.7" height="10" fill="#e6db74"/>
+<rect x="1122.3" y="300" width="8.6" height="10" fill="#f472b6"/>
+<rect x="1130.5" y="300" width="6.8" height="10" fill="#34d399"/>
+<rect x="1136.8" y="300" width="3.7" height="10" fill="#475569"/>
+</g>
+<circle cx="844" cy="326" r="4" fill="#8b5cf6"/><text x="854" y="330" font-size="11" fill="#cbd5e1">TypeScript <tspan fill="#475569">78.0%</tspan></text>
+<circle cx="1000" cy="326" r="4" fill="#22d3ee"/><text x="1010" y="330" font-size="11" fill="#cbd5e1">Shell <tspan fill="#475569">10.0%</tspan></text>
+<circle cx="844" cy="346" r="4" fill="#e6db74"/><text x="854" y="350" font-size="11" fill="#cbd5e1">PLpgSQL <tspan fill="#475569">6.1%</tspan></text>
+<circle cx="1000" cy="346" r="4" fill="#f472b6"/><text x="1010" y="350" font-size="11" fill="#cbd5e1">Python <tspan fill="#475569">2.7%</tspan></text>
+<circle cx="844" cy="366" r="4" fill="#34d399"/><text x="854" y="370" font-size="11" fill="#cbd5e1">CSS <tspan fill="#475569">2.1%</tspan></text>
+<circle cx="1000" cy="366" r="4" fill="#475569"/><text x="1010" y="370" font-size="11" fill="#cbd5e1">Other <tspan fill="#475569">1.1%</tspan></text>
+</svg>
