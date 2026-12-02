@@ -50,17 +50,17 @@ text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation
 <text x="854" y="136" font-size="26" font-weight="700" fill="url(#g)">706</text>
 <text x="854" y="154" font-size="10" fill="#475569">contributions · 1y</text></g>
 <g class="tile"><rect x="996" y="84" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
-<text x="1010" y="106" font-size="11" fill="#64748b">active_days</text>
-<text x="1010" y="136" font-size="26" font-weight="700" fill="url(#g)">67</text>
-<text x="1010" y="154" font-size="10" fill="#475569">18% of the year</text></g>
+<text x="1010" y="106" font-size="11" fill="#64748b">last_30d</text>
+<text x="1010" y="136" font-size="26" font-weight="700" fill="url(#g)">305</text>
+<text x="1010" y="154" font-size="10" fill="#475569">+724% vs prev 30d</text></g>
 <g class="tile"><rect x="840" y="176" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
-<text x="854" y="198" font-size="11" fill="#64748b">current_streak</text>
-<text x="854" y="228" font-size="26" font-weight="700" fill="url(#g)">2d</text>
-<text x="854" y="246" font-size="10" fill="#475569">consecutive days</text></g>
+<text x="854" y="198" font-size="11" fill="#64748b">best_week</text>
+<text x="854" y="228" font-size="26" font-weight="700" fill="url(#g)">144</text>
+<text x="854" y="246" font-size="10" fill="#475569">peak throughput</text></g>
 <g class="tile"><rect x="996" y="176" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
-<text x="1010" y="198" font-size="11" fill="#64748b">best_week</text>
-<text x="1010" y="228" font-size="26" font-weight="700" fill="url(#g)">144</text>
-<text x="1010" y="246" font-size="10" fill="#475569">peak throughput</text></g>
+<text x="1010" y="198" font-size="11" fill="#64748b">longest_streak</text>
+<text x="1010" y="228" font-size="26" font-weight="700" fill="url(#g)">7d</text>
+<text x="1010" y="246" font-size="10" fill="#475569">consecutive days</text></g>
 <text x="840" y="290" font-size="11" fill="#64748b">dataset_mix</text>
 <g clip-path="url(#mix)"><rect x="840" y="300" width="300" height="10" fill="#1e2233"/>
 <rect x="840.0" y="300" width="234.6" height="10" fill="#8b5cf6"/>
