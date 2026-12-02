@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="nerdcuba — AI agents that run businesses while you sleep" width="100%"/>
+<img src="./assets/banner-v2.svg" alt="nerdcuba — founder · engineer · from bare metal to LLMs" width="100%"/>
 
 <br/>
 
