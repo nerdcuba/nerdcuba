@@ -104,14 +104,9 @@ hardware    → ASUS ROG NUC · RTX GPUs · Raspberry Pi · homelab
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## 📈 Training log
+## 📈 Training run
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nerdcuba/nerdcuba/output/snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/nerdcuba/nerdcuba/output/snake.svg">
-</picture>
-</div>
+<img src="./assets/training-log.svg" alt="GitHub activity as an ML training run: weekly contributions, streaks and language mix" width="100%"/>
 
 <br/>
 
