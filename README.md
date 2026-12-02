@@ -15,7 +15,7 @@
 
 <img src="./assets/model-card.svg" alt="model card: nerdcuba-2026 — co-founder @ Nuntio AI, multi-agent systems, automation, infra, privacy" width="100%"/>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/divider-line.svg" width="100%"/>
 
 ## ⚡ Deployments
 
@@ -77,7 +77,7 @@ AI-assisted sports picks: daily analysis for NBA, football and baseball. Max 2�
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/divider-line.svg" width="100%"/>
 
 ## 🧰 Dependencies
 
@@ -101,7 +101,7 @@ hardware    → ASUS ROG NUC · RTX GPUs · Raspberry Pi · homelab
 ```
 </details>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./assets/divider-line.svg" width="100%"/>
 
 ## 📈 Training run
 
