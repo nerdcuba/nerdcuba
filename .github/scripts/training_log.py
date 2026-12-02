@@ -99,8 +99,8 @@ def render(total, days, langs):
     active = sum(1 for _, c in days if c > 0)
     best = max(wsum) if wsum else 0
 
-    W, H = 1200, 400
-    cx0, cx1, cy0, cy1 = 64, 790, 96, 330
+    W, H = 1200, 460
+    cx0, cx1, cy0, cy1 = 78, 770, 116, 380
     top = max(4, int(best * 1.15 + 0.999))
     n = len(wsum)
     pts = [(cx0 + (cx1 - cx0) * i / max(1, n - 1), cy1 - (cy1 - cy0) * v / top) for i, v in enumerate(wsum)]
@@ -113,7 +113,7 @@ def render(total, days, langs):
 <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{VIO}" stop-opacity=".35"/><stop offset="1" stop-color="{VIO}" stop-opacity="0"/></linearGradient>
 <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{VIO}" stop-opacity=".7"/><stop offset="1" stop-color="{CYA}" stop-opacity=".3"/></linearGradient>
 <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="mix"><rect x="840" y="300" width="300" height="10" rx="5"/></clipPath>
+<clipPath id="mix"><rect x="820" y="354" width="340" height="12" rx="6"/></clipPath>
 </defs>
 <style>
 @keyframes draw{{from{{stroke-dasharray:1;stroke-dashoffset:1}}to{{stroke-dasharray:1;stroke-dashoffset:0}}}}
@@ -128,23 +128,23 @@ text{{font-family:{FONT}}}
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{BG}" stroke="url(#bd)" stroke-width="1.5"/>''')
     upd = dt.date.today().isoformat()
     dots = "".join(f'<tspan fill="#34d399" opacity=".15">.<animate attributeName="opacity" values=".15;1;.15" dur="1.5s" begin="{i*0.25}s" repeatCount="indefinite"/></tspan>' for i in range(3))
-    s.append(f'''<circle cx="34" cy="38" r="4.5" fill="#34d399" class="pl"/>
-<text x="48" y="43" font-size="14" fill="{TXT}">run: <tspan fill="{YEL}">{escape(USER)}/activity</tspan> <tspan fill="{MUTED}">· status:</tspan> <tspan fill="#34d399">training</tspan>{dots}</text>
-<text x="{W-32}" y="43" font-size="12" fill="{MUTED}" text-anchor="end">updated {upd} · window: 52w</text>
-<path d="M1,62 H{W-1}" stroke="#fff" stroke-opacity=".06"/>''')
+    s.append(f'''<circle cx="36" cy="41" r="5" fill="#34d399" class="pl"/>
+<text x="52" y="47" font-size="18" fill="{TXT}">run: <tspan fill="{YEL}">{escape(USER)}/activity</tspan> <tspan fill="{MUTED}">· status:</tspan> <tspan fill="#34d399">training</tspan>{dots}</text>
+<text x="{W-32}" y="47" font-size="14" fill="{MUTED}" text-anchor="end">updated {upd} · window: 52w</text>
+<path d="M1,72 H{W-1}" stroke="#fff" stroke-opacity=".06"/>''')
     # chart
-    s.append(f'<text x="{cx0}" y="86" font-size="12" fill="{MUTED}">train/contributions_per_week</text>')
+    s.append(f'<text x="{cx0}" y="102" font-size="14" fill="{MUTED}">train/contributions_per_week</text>')
     for k in range(5):
         y = cy1 - (cy1 - cy0) * k / 4
         s.append(f'<path d="M{cx0},{y:.1f} H{cx1}" stroke="#fff" stroke-opacity="{.10 if k == 0 else .045}"/>')
-        s.append(f'<text x="{cx0-10}" y="{y+4:.1f}" font-size="11" fill="#475569" text-anchor="end">{round(top*k/4)}</text>')
+        s.append(f'<text x="{cx0-10}" y="{y+4:.1f}" font-size="14" fill="#475569" text-anchor="end">{round(top*k/4)}</text>')
     seen = set()
     for i, w in enumerate(weeks):
         m = dt.date.fromisoformat(w[0][0]).strftime("%b").lower()
         if m not in seen and i % 4 == 0 and i >= 2:
             seen.add(m)
             x = cx0 + (cx1 - cx0) * i / max(1, n - 1)
-            s.append(f'<text x="{x:.1f}" y="{cy1+20}" font-size="11" fill="#475569" text-anchor="middle">{m}</text>')
+            s.append(f'<text x="{x:.1f}" y="{cy1+26}" font-size="14" fill="#475569" text-anchor="middle">{m}</text>')
     if line:
         s.append(f'<path d="{area}" fill="url(#a)" class="ar"/>')
         s.append(f'<path d="{line}" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" pathLength="1" class="ln" id="curve"/>')
@@ -160,29 +160,29 @@ text{{font-family:{FONT}}}
     tiles = [("total_steps", f"{total:,}", "contributions · 1y"), ("last_30d", f"{last30:,}", trend),
              ("best_week", f"{best}", "peak throughput"), ("longest_streak", f"{longest}d", "consecutive days")]
     for i, (k, v, sub) in enumerate(tiles):
-        x, y = 840 + (i % 2) * 156, 84 + (i // 2) * 92
-        s.append(f'''<g class="tile"><rect x="{x}" y="{y}" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
-<text x="{x+14}" y="{y+22}" font-size="11" fill="{MUTED}">{k}</text>
-<text x="{x+14}" y="{y+52}" font-size="26" font-weight="700" fill="url(#g)">{v}</text>
-<text x="{x+14}" y="{y+70}" font-size="10" fill="#475569">{sub}</text></g>''')
+        x, y = 820 + (i % 2) * 178, 92 + (i // 2) * 114
+        s.append(f'''<g class="tile"><rect x="{x}" y="{y}" width="162" height="102" rx="12" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
+<text x="{x+16}" y="{y+27}" font-size="14" fill="{MUTED}">{k}</text>
+<text x="{x+16}" y="{y+66}" font-size="34" font-weight="700" fill="url(#g)">{v}</text>
+<text x="{x+16}" y="{y+88}" font-size="12" fill="#475569">{sub}</text></g>''')
     # dataset mix
     tot = sum(langs.values()) or 1
     top5 = sorted(langs.items(), key=lambda kv: -kv[1])[:5]
     other = tot - sum(v for _, v in top5)
     parts = top5 + ([("Other", other)] if other > 0 else [])
-    s.append(f'<text x="840" y="290" font-size="11" fill="{MUTED}">dataset_mix</text>')
-    s.append(f'<g clip-path="url(#mix)"><rect x="840" y="300" width="300" height="10" fill="#1e2233"/>')
-    x = 840.0
+    s.append(f'<text x="820" y="342" font-size="14" fill="{MUTED}">dataset_mix</text>')
+    s.append(f'<g clip-path="url(#mix)"><rect x="820" y="354" width="340" height="12" fill="#1e2233"/>')
+    x = 820.0
     for i, (name, v) in enumerate(parts):
-        w = 300 * v / tot
-        s.append(f'<rect x="{x:.1f}" y="300" width="{w+.5:.1f}" height="10" fill="{MIX_COLORS[i % len(MIX_COLORS)]}"/>')
+        w = 340 * v / tot
+        s.append(f'<rect x="{x:.1f}" y="354" width="{w+.5:.1f}" height="12" fill="{MIX_COLORS[i % len(MIX_COLORS)]}"/>')
         x += w
-    s.append('<rect x="760" y="300" width="70" height="10" fill="url(#sh)"><animate attributeName="x" values="760;1160;1160" keyTimes="0;.4;1" dur="5s" begin="1.5s" repeatCount="indefinite"/></rect>')
+    s.append('<rect x="740" y="354" width="80" height="12" fill="url(#sh)"><animate attributeName="x" values="740;1160;1160" keyTimes="0;.4;1" dur="5s" begin="1.5s" repeatCount="indefinite"/></rect>')
     s.append('</g>')
     for i, (name, v) in enumerate(parts[:6]):
-        lx, ly = 840 + (i % 2) * 156, 330 + (i // 2) * 20
-        s.append(f'<circle cx="{lx+4}" cy="{ly-4}" r="4" fill="{MIX_COLORS[i % len(MIX_COLORS)]}"/>'
-                 f'<text x="{lx+14}" y="{ly}" font-size="11" fill="#cbd5e1">{escape(name)} <tspan fill="#475569">{v*100/tot:.1f}%</tspan></text>')
+        lx, ly = 820 + (i % 2) * 178, 392 + (i // 2) * 24
+        s.append(f'<circle cx="{lx+5}" cy="{ly-5}" r="5" fill="{MIX_COLORS[i % len(MIX_COLORS)]}"/>'
+                 f'<text x="{lx+16}" y="{ly}" font-size="14" fill="#cbd5e1">{escape(name)} <tspan fill="#475569">{v*100/tot:.1f}%</tspan></text>')
     s.append("</svg>")
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w") as f:

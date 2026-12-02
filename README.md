@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="nerdcuba — builder · multi-agent systems · automation" width="100%"/>
+<img src="./assets/banner.svg" alt="nerdcuba — AI agents that run businesses while you sleep" width="100%"/>
 
 <br/>
 
@@ -90,13 +90,10 @@ AI-assisted sports picks: daily analysis for NBA, football and baseball. Max 2�
 </p>
 
 <details>
-<summary><b><code>$ cat requirements.txt</code></b></summary>
+<summary><b><code>$ cat extras.txt</code></b></summary>
 
 ```text
-agents      → Claude API · Anthropic SDK · MCP · OpenAI
 bots        → Telegram · WhatsApp · Selenium
-infra       → Proxmox · Tailscale · Cloudflare Tunnels
-desktop     → CachyOS · Hyprland
 privacy     → Tor · Whonix · Tails · hardened VMs
 hardware    → ASUS ROG NUC · RTX GPUs · Raspberry Pi · homelab
 ```

@@ -144,7 +144,7 @@
 <circle cx="82" cy="78" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="94" y="82.5" font-size="13" fill="#cbd5e1">online · nerdcuba-2026</text>
 <text x="60" y="170" font-size="76" font-weight="800" fill="url(#g)" letter-spacing="-2">nerdcuba</text>
-<text x="64" y="212" font-size="19" fill="#94a3b8">builder <tspan fill="#8b5cf6">·</tspan> multi-agent systems <tspan fill="#8b5cf6">·</tspan> automation</text>
+<text x="64" y="212" font-size="19" fill="#94a3b8">AI agents that run businesses <tspan fill="#22d3ee">while you sleep</tspan></text>
 <text x="64" y="262" font-size="16" fill="#e6db74">&gt; <tspan fill="#e2e8f0">ship first, optimize later</tspan><tspan fill="#22d3ee">▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
 </g>
 </g>

@@ -28,7 +28,7 @@
 <text x="72" y="272" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">os</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">CachyOS · Hyprland</tspan><tspan fill="#64748b">  # btw</tspan></text></g>
 <g class="l" style="animation-delay:1.79s">
 <text x="34" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 8</text>
-<text x="72" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">runtime</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">night-shift</tspan><tspan fill="#64748b">  # while you sleep</tspan></text></g>
+<text x="72" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">runtime</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">night-shift</tspan><tspan fill="#64748b">  # always on</tspan></text></g>
 <g class="l" style="animation-delay:2.01s">
 <text x="34" y="332" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 9</text>
 <text x="72" y="332" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">status</tspan><tspan fill="#64748b">: </tspan><tspan fill="#34d399">● shipping</tspan></text></g>
