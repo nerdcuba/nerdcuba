@@ -66,10 +66,10 @@ Tech-news blog run by an LLM pipeline that researches, writes and publishes on i
 </td>
 <td width="50%" valign="top">
 
-### 🧪 Polybot &nbsp;<sub>`EXPERIMENT`</sub>
-Agent that monitors and scores prediction markets on Polymarket.
+### 👑 CrownPicks &nbsp;<sub>`LIVE`</sub>
+AI-assisted sports picks: daily analysis for NBA, football and baseball. Max 2–3 picks a day, value over volume.
 
-`python` `signals` `markets`
+`claude` `sports analytics` `value betting`
 
 </td>
 </tr>
@@ -81,7 +81,12 @@ Agent that monitors and scores prediction markets on Polymarket.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,python,bash,react,nodejs,tailwind,supabase&theme=dark" alt="languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,raspberrypi,docker,cloudflare,git,github&theme=dark" alt="infra" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,raspberrypi,docker,cloudflare,git,github&theme=dark" alt="infra" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/daily_driver-CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white&labelColor=0a0b14" alt="CachyOS"/>
+  <img src="https://img.shields.io/badge/wm-Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=0a0b14&labelColor=0a0b14" alt="Hyprland"/>
 </p>
 
 <details>
@@ -90,7 +95,8 @@ Agent that monitors and scores prediction markets on Polymarket.
 ```text
 agents      → Claude API · Anthropic SDK · MCP · OpenAI
 bots        → Telegram · WhatsApp · Selenium
-infra       → Proxmox · Tailscale · Cloudflare Tunnels · Ubuntu Server
+infra       → Proxmox · Tailscale · Cloudflare Tunnels
+desktop     → CachyOS · Hyprland
 privacy     → Tor · Whonix · Tails · hardened VMs
 hardware    → ASUS ROG NUC · RTX GPUs · Raspberry Pi · homelab
 ```
