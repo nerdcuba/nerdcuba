@@ -149,8 +149,11 @@ text{{font-family:{FONT}}}
         lx, ly = pts[-1]
         s.append(f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="9" fill="{CYA}" class="pl" opacity=".3"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="{CYA}"/>')
     # tiles
-    tiles = [("total_steps", f"{total:,}", "contributions · 1y"), ("active_days", f"{active}", f"{active*100//max(1,len(days))}% of the year"),
-             ("current_streak", f"{cur}d", "consecutive days"), ("best_week", f"{best}", "peak throughput")]
+    last30 = sum(c for _, c in days[-30:])
+    prev30 = sum(c for _, c in days[-60:-30])
+    trend = f"+{(last30-prev30)*100//prev30}% vs prev 30d" if prev30 and last30 > prev30 else "momentum"
+    tiles = [("total_steps", f"{total:,}", "contributions · 1y"), ("last_30d", f"{last30:,}", trend),
+             ("best_week", f"{best}", "peak throughput"), ("longest_streak", f"{longest}d", "consecutive days")]
     for i, (k, v, sub) in enumerate(tiles):
         x, y = 840 + (i % 2) * 156, 84 + (i // 2) * 92
         s.append(f'''<g class="tile"><rect x="{x}" y="{y}" width="144" height="80" rx="10" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".07"/>
