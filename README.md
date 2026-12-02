@@ -27,6 +27,8 @@
 
 **Run your business on autopilot.** A team of coordinated AI agents that runs operations end-to-end — customer conversations, CRM, inventory, invoicing and analytics — on top of the tools you already use.
 
+<a href="https://nuntio.ai"><img src="./assets/nuntio-demo.gif" alt="Nuntio AI demo: agent chat, WhatsApp inbox, metrics and calendar" width="100%"/></a>
+
 ```diff
 + unified inbox      WhatsApp · Instagram · Messenger · Telegram
 + integrations       Stripe · Shopify · Holded · Google Calendar
