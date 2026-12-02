@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396">
+<defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".3"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="394" rx="16" fill="#0a0b14" stroke="url(#bd)" stroke-width="1.5"/>
+<path d="M1,52 H1199" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="30" cy="27" r="6" fill="#ff5f57"/><circle cx="50" cy="27" r="6" fill="#febc2e"/><circle cx="70" cy="27" r="6" fill="#28c840"/>
+<style>@keyframes f{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}.l{animation:f .4s ease-out both}</style>
+<text x="600.0" y="32" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#64748b">~/nerdcuba.model.yaml</text>
+<g class="l" style="animation-delay:0.25s">
+<text x="34" y="92" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 1</text>
+<text x="72" y="92" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#64748b"># model card</tspan></text></g>
+<g class="l" style="animation-delay:0.47s">
+<text x="34" y="122" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 2</text>
+<text x="72" y="122" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">model</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e6db74">nerdcuba-2026</tspan></text></g>
+<g class="l" style="animation-delay:0.69s">
+<text x="34" y="152" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 3</text>
+<text x="72" y="152" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">role</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">co-founder @ Nuntio AI · self-taught engineer</tspan></text></g>
+<g class="l" style="animation-delay:0.91s">
+<text x="34" y="182" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 4</text>
+<text x="72" y="182" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">capabilities</tspan><tspan fill="#64748b">: </tspan><tspan fill="#64748b">[</tspan><tspan fill="#22d3ee">multi-agent systems, automation, infra, privacy</tspan><tspan fill="#64748b">]</tspan></text></g>
+<g class="l" style="animation-delay:1.13s">
+<text x="34" y="212" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 5</text>
+<text x="72" y="212" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">stack</tspan><tspan fill="#64748b">: </tspan><tspan fill="#64748b">[</tspan><tspan fill="#22d3ee">TypeScript, Python, Bash, Claude API, MCP</tspan><tspan fill="#64748b">]</tspan></text></g>
+<g class="l" style="animation-delay:1.35s">
+<text x="34" y="242" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 6</text>
+<text x="72" y="242" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">infra</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">Proxmox homelab · Cloudflare · Tailscale</tspan></text></g>
+<g class="l" style="animation-delay:1.57s">
+<text x="34" y="272" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 7</text>
+<text x="72" y="272" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">os</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">CachyOS · Hyprland</tspan><tspan fill="#64748b">  # btw</tspan></text></g>
+<g class="l" style="animation-delay:1.79s">
+<text x="34" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 8</text>
+<text x="72" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">runtime</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">night-shift</tspan><tspan fill="#64748b">  # always on</tspan></text></g>
+<g class="l" style="animation-delay:2.01s">
+<text x="34" y="332" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#334155"> 9</text>
+<text x="72" y="332" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" xml:space="preserve"><tspan fill="#8b5cf6">status</tspan><tspan fill="#64748b">: </tspan><tspan fill="#34d399">● shipping</tspan></text></g>
+<text x="72" y="362" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="17" fill="#22d3ee" opacity="0">▍<animate attributeName="opacity" values="0;1;0" dur="1s" begin="2.23s" repeatCount="indefinite"/></text>
+</svg>
